@@ -1,0 +1,17 @@
+global:
+  resolve_timeout: 5m
+
+  smtp_smarthost: 'smtp.gmail.com:587'
+  smtp_from: 'ajayrscoe@gmail.com'
+  smtp_auth_username: 'ajayrscoe@gmail.com'
+  smtp_auth_password: 'pnyn lmeg jylp nvtm'
+  smtp_require_tls: true
+
+route:
+  receiver: email-notifications
+
+receivers:
+  - name: email-notifications
+    email_configs:
+      - to: 'ajayrscoe@gmail.com'
+        send_resolved: true
